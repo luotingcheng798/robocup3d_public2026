@@ -1,1 +1,0 @@
-Exported from model = PPO.load("../../save_models/v317_griffin/simple_kick_model_010_12240000_steps.zip", device="cpu") 2023/07/02
