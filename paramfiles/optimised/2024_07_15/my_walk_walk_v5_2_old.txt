@@ -1,0 +1,12 @@
+utwalk_max_step_size_angle	1.2983577141680587
+utwalk_max_step_size_x	190.64412634830262
+utwalk_max_step_size_y	121.95858944545039
+utwalk_shift_amount	-14.235372321000419
+utwalk_walk_height	231.51606236548338
+utwalk_step_height	60.77910179533031
+utwalk_phase_length	0.04735127739410644
+utwalk_pid_step_size_all	0.03212751171654482
+utwalk_max_normal_com_error	-32.842015768976175
+utwalk_max_acceptable_com_error	206.62738468536938
+utwalk_fwd_offset	0.15120459444703016
+utwalk_fwd_offset_factor	0.7258799388807513

@@ -1,0 +1,12 @@
+This is the parameter file for the walkForward task, ran on 2022-06-20_20-42-48 and added to this branch on 2022-06-23
+This optimised the following:
+
+This started from (paramfiles/new_Params_t0.txt) and optimised it with a GA with pop size = 20.
+### Results
+This got a final fitness score of 6.6936681957508295 (in the run), 
+and the result from the analyse_variance was:
+
+mean       std         max        min       
+6.66       0.14       6.79       6.17  
+
+This walk may cause robots to fall over though. More testing is required on this front.

@@ -1,0 +1,21 @@
+This is the parameter file for the kick_score_single task, ran on 2022-05-19_10-18-33 and added to this branch on 2022-05-26
+SHA: 2fc1f0c3cf6aa4d83d3730e56678d33fa48a46ea
+This optimised the following:
+
+
+Run 40 runs
+
+X = sort(alls)[:10]
+fitness = mean(X) - std(X)
+
+and optimise using SA
+
+### Results
+This got a final fitness score of 4.25 (in the run), 
+and the result from the analyse_variance was:
+
+mean       std         max        min       
+4.54       0.18        4.87       3.97
+
+
+Looking at the kick visually, it seems much more stable than the default parameter file, in that it kicks within the circle much less. The max distance does not seem to change particularly much.

@@ -1,0 +1,12 @@
+This is the parameter file for the kick_score_single task, ran on 2022-06-02_15-36-39 and added to this branch on 2022-06-06
+This optimised the following:
+
+This started from (paramfiles/optimised/2022_05_26_kick_ik/params_kick.txt) and optimised it with a GA with pop size = 20.
+### Results
+This got a final fitness score of 4.75 (in the run), 
+and the result from the analyse_variance was:
+
+mean       std         max        min       
+4.92       0.24        5.38       4.32      
+
+Anecdotally, the kick seems pretty good.

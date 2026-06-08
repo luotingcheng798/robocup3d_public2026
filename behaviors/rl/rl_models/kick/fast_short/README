@@ -1,0 +1,1 @@
+Exported from model = model = PPO.load("../../save_models/v346_robo2/simple_kick_model_036_12820000_steps.zip", device="cpu") 2023/07/03
